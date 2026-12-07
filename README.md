@@ -2,6 +2,8 @@
 
 A personal **visual instrument / digital darkroom** for experimental video art and digital photo art.
 
+To rebuild Phosphene from scratch (or to hand the instrument to another model), start with **[`PHOSPHENE_SPEC.md`](./PHOSPHENE_SPEC.md)** — intent, occupancy contract, file map, and what not to reinvent. Then read the source it names. When the spec and the code disagree, the code on this branch wins.
+
 Not a Premiere or Photoshop clone. Phosphene is a GPU effect pipeline with a tactile, slightly weird control surface: drop in images or video, stack modular GLSL effects, randomize, feed the output back into itself, and export stills or frame-by-frame video.
 
 ## If you don’t write code
